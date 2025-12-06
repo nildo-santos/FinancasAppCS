@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/1 - PRESENTATION/">
+    <Project Path="FinancasApp.WEB/FinancasApp.WEB.csproj" />
+  </Folder>
+  <Folder Name="/2 - APPLICATION/">
+    <Project Path="FinancasApp.API/FinancasApp.API.csproj" />
+  </Folder>
+  <Folder Name="/3 - DOMAIN/">
+    <Project Path="FinancasApp.Domain/FinancasApp.Domain.csproj" />
+  </Folder>
+  <Folder Name="/4 - INFRASTRUCTURE/">
+    <Project Path="FinancasApp.Infra.Data/FinancasApp.Infra.Data.csproj" />
+  </Folder>
+</Solution>
